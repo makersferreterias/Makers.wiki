@@ -2,15 +2,25 @@
 ## Captura de Artículos
 <pre>
 </pre>
-**_Posicionarse en el menú <`Catálogos`> y dar clic en <`captura de artículos`> _**
+**_Posicionarse en el menú <`Catálogos`> y dar clic en <`captura de artículos`>_**
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_01_Captura_de_articulos.PNG)
 
-**_Si se tiene la clave del producto ingresarla en el apartado <`Artículo`> y si se hace alguna modificación dar clic en el botón <`Grabar`> _**
+**_Si se tiene la clave del producto ingresarla en el apartado <`Artículo`> y si se hace alguna modificación dar clic en el botón <`Grabar`>_**
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_02_Captura_de_articulos.PNG)
-
+***
 ## Tabular de  familias
+<pre>
+</pre>
+**_Posicionarse en el menú <`Catálogos`> y dar clic en <`Tabular de artículos`>_**
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_01_Tabular_de_articulos.PNG)
+
+**_Dar clic en el botón <`Buscar`> para que se muestre información de los artículos_**
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_02_Tabular_de_articulos.PNG)
+
 
 ## Tabular de marcas
 
