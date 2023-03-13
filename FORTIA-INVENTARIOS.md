@@ -1,0 +1,92 @@
+# Menú Catálogos
+## Captura de Artículos
+
+## Tabular de  familias
+
+## Tabular de marcas
+
+## Tabular de almacenes
+
+## Tabular de ubicaciones
+
+## Captura de atributos
+
+## Captura de herramientas
+
+## Control artículos x No. serie
+
+## Config. artículos en producción
+
+## Tabular de mercancía para renta
+
+## Operaciones de inventarios
+
+
+
+# Menú Procesos
+## Compras
+
+## Asistente de compras para gerente
+
+## Traspasos
+
+## Consumos y prestamos
+
+## Trabajos y obras
+
+## Control de artículos
+
+## Apertura de crédito y cobranza
+
+## Devoluciones sobre ventas
+
+## Conteos
+
+## Ajustes
+
+## Objetivos de ventas
+
+## Mercancía en reparación
+
+## Solicitud de artículos para bodega
+
+
+# Menú Consultas
+## Consulta de pedidos de ventas
+
+## Consulta de facturas de ventas
+
+## Consulta de cambio de ruta
+
+## Consulta de pedidos de compras
+
+## Programación de pedidos a proveedor
+
+## Consulta de salidas por consumo interno
+
+## Consulta de validaciones
+
+## Consulta de operaciones de inventario
+
+## Tabular de operaciones de inventario validas para ventas
+
+## Consulta de traspasos pendientes de recibir
+
+## Consulta de solicitudes de mercancía a reparación
+
+## Localización y status de la merc. por traspasos
+
+## Consulta analítica orgánica objetivo de ventas
+
+## Consulta analítica material (defectuoso o faltante)
+
+## Consulta conteo de material caducable
+
+
+
+
+
+# Menú Utilerías
+
+# Menú Reportes
+
