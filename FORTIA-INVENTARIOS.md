@@ -84,9 +84,23 @@
 
 
 
-
-
 # Menú Utilerías
+## Configuración de artículos para empresas
+
+## Configuración de empresas para artículos
+
 
 # Menú Reportes
+## Reportes
+
+## Etiquetas para producto
+
+## Etiquetas para anaqueles
+
+## Etiquetas para conteos
+
+## Etiquetas IMEGO
+
+## Etiquetas cambios de precios autorizados
+
 
