@@ -2,7 +2,7 @@
 ## Captura de Artículos
 <pre>
 </pre>
-**_Posicionarse en el menú <`Catálogos`> y dar clic en <`captura de artículos`>_**
+**_Posicionarse en el menú <`Catálogos`> y dar clic en <`Captura de artículos`>_**
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_01_Captura_de_articulos.PNG)
 
@@ -10,7 +10,7 @@
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_02_Captura_de_articulos.PNG)
 ***
-## Tabular de  familias
+## Tabular de  artículos
 <pre>
 </pre>
 **_Posicionarse en el menú <`Catálogos`> y dar clic en <`Tabular de artículos`>_**
@@ -21,6 +21,14 @@
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_02_Tabular_de_articulos.PNG)
 
+## Tabular de familias
+<pre>
+</pre>
+**_Posicionarse en el menú <`Catálogos`> y dar clic en <`Tabular de familias`>_**
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_01_Tabular_de_familias.PNG)
+
+**_Posicionarse en el menú <`Catálogos`> y dar clic en <`Tabular de familias`>_**
 
 ## Tabular de marcas
 
