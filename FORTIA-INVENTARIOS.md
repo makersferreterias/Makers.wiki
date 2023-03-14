@@ -1,6 +1,7 @@
 # Menú Catálogos
 ## Captura de Artículos
 <pre>
+COMENTARIOS
 </pre>
 **_Posicionarse en el menú <`Catálogos`> y dar clic en <`Captura de artículos`>_**
 
