@@ -21,8 +21,13 @@ COMENTARIOS
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_07_Captura_de_articulos.PNG)
 
+### BackOrder Prov.
 
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_08_Captura_de_articulos.PNG)
 
+### BackOrder Ctes
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_09_Captura_de_articulos.PNG)
 
 ***
 ## Tabular de  artículos
