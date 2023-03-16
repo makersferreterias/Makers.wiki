@@ -29,6 +29,15 @@ COMENTARIOS
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_09_Captura_de_articulos.PNG)
 
+### BackOrder Prov Canc.
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_10_Captura_de_articulos.PNG)
+
+### Compras
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_11_Captura_de_articulos.PNG)
+
+
 ***
 ## Tabular de  artículos
 <pre>
