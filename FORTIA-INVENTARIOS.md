@@ -7,9 +7,23 @@ COMENTARIOS
 
 ![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_01_Captura_de_articulos.PNG)
 
-**_Si se tiene la clave del producto ingresarla en el apartado <`Artículo`> y si se hace alguna modificación dar clic en el botón <`Grabar`>_**
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_03_Captura_de_articulos.PNG)
 
-![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_02_Captura_de_articulos.PNG)
+### Existencias
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_04_Captura_de_articulos.PNG)
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_05_Captura_de_articulos.PNG)
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_06_Captura_de_articulos.PNG)
+
+### BackOrder Transito
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_07_Captura_de_articulos.PNG)
+
+
+
+
 ***
 ## Tabular de  artículos
 <pre>
