@@ -2,6 +2,44 @@
 
 ## Captura de artículos
 
+<pre>
+COMENTARIOS
+</pre>
+**_Posicionarse en el menú <`Catálogos`> y dar clic en <`Captura de artículos`>_**
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Fortia_Compras_Catalogos_01_Captura_de_articulos.PNG)
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_03_Captura_de_articulos.PNG)
+
+### Existencias
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_04_Captura_de_articulos.PNG)
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_05_Captura_de_articulos.PNG)
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_06_Captura_de_articulos.PNG)
+
+### BackOrder Transito
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_07_Captura_de_articulos.PNG)
+
+### BackOrder Prov.
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_08_Captura_de_articulos.PNG)
+
+### BackOrder Ctes
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_09_Captura_de_articulos.PNG)
+
+### BackOrder Prov Canc.
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_10_Captura_de_articulos.PNG)
+
+### Compras
+
+![](https://github.com/makersferreterias/Galeria/blob/main/Im%C3%A1genes/Catalogos_11_Captura_de_articulos.PNG)
+
+
 ## Consulta de artículos temporales
 
 ## Control artículos x No. serie
