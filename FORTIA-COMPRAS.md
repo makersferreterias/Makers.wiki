@@ -1,4 +1,4 @@
-# Catálogos
+# Menú Catálogos
 
 ## Captura de artículos
 
@@ -78,7 +78,7 @@ COMENTARIOS
 
 ## Fracción arancelaria
 
-# Procesos
+# Menú Procesos
 
 ## Asistente de compras (Requisición)
 
@@ -110,7 +110,7 @@ COMENTARIOS
 
 ## Captura de artículos para analizar con la competencia
 
-# Consultas
+# Menú Consultas
 
 ## Consulta de lista de precios (Proveedor)
 
@@ -122,6 +122,6 @@ COMENTARIOS
 
 ## Consulta de actividades pedidos a proveedor
 
-# Utilerias
+# Menú Utilerías
 
 ## Mandar email a proveedores
